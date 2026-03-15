@@ -1,0 +1,27 @@
+{
+  "name": "comet-browser-ollama",
+  "version": "1.0.0",
+  "description": "Comet Browser UI clone powered by Ollama - Educational Purpose",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1,
+    "start": "node server.js"
+  
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MOHAMEDPARVEZMAHAROOF/comet-browser-ollama.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MOHAMEDPARVEZMAHAROOF/comet-browser-ollama/issues"
+  },
+  "homepage": "https://github.com/MOHAMEDPARVEZMAHAROOF/comet-browser-ollama#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
